@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="Computer repair, laptop servicing, Windows installation,
+printer troubleshooting and PC upgrades.">
+
+<title>Delta PC Care & Computer Solutions</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f1f5f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: #12345a;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+nav {
+    background: #071e38;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+section {
+    padding: 35px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    color: #12345a;
+}
+
+.hero {
+    background: #dceafa;
+    text-align: center;
+    padding: 55px 20px;
+    max-width: none;
+}
+
+.hero h2 {
+    font-size: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #087443;
+    color: white;
+    padding: 12px 22px;
+    margin: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.card h3 {
+    color: #12345a;
+}
+
+details {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.contact {
+    background: #e0edf8;
+    max-width: none;
+    text-align: center;
+}
+
+footer {
+    background: #071e38;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Delta PC Care & Computer Solutions</h1>
+	<h1>Sunil Kumar M N</h1>
+    <p>Computer Repair and Technical Support</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#troubleshooting">Troubleshooting</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+
+    <h2>Welcome to Delta PC Care</h2>
+
+	<img src="Desktop pc.png"
+     		alt="Computer"
+     		width="450">
+	<img src="Computer shop.png"
+     		alt="Computer shop"
+     		width="400">
+	<img src="Desktop pc.png"
+     		alt="Computer"
+     		width="450">
+
+    <p>
+        Desktop and Laptop Repair,
+        Windows Installation,
+        Printer Support and Networking.
+    </p>
+
+    <a href="#services" class="button">
+        View Our Services
+    </a>
+
+    <a href="#contact" class="button">
+        Contact Us
+    </a>
+
+
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+
+<p>
+Delta PC Care & Computer Solutions provides
+computer maintenance, troubleshooting
+and technical support.
+</p>
+
+<p>
+We help customers solve hardware,
+software, printer and networking problems.
+</p>
+
+</section>
+
+<section id="services">
+
+<h2>Our Computer Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Desktop Repair</h3>
+<p>
+Desktop diagnosis and hardware
+troubleshooting.
+</p>
+</div>
+
+<div class="card">
+<h3>Laptop Repair</h3>
+<p>
+Laptop performance and software
+troubleshooting.
+</p>
+</div>
+
+<div class="card">
+<h3>Windows Installation</h3>
+<p>
+Windows installation, setup,
+drivers and updates.
+</p>
+</div>
+
+<div class="card">
+<h3>Printer Services</h3>
+<p>
+Printer installation, sharing,
+spooler and driver troubleshooting.
+</p>
+</div>
+
+<div class="card">
+<h3>Computer Networking</h3>
+<p>
+LAN setup, Wi-Fi troubleshooting
+and network printer configuration.
+</p>
+</div>
+
+<div class="card">
+<h3>HDD, SSD, NVMe, RAM & Windows Upgrade</h3>
+<p>
+Computer performance upgrades
+and storage replacement.
+</p>
+</div>
+
+<div class="card">
+<h3>Data Backup</h3>
+<p>
+File backup and data recovery
+assessment.
+</p>
+</div>
+
+<div class="card">
+<h3>PC Assembly</h3>
+<p>
+Desktop computer assembly
+and hardware installation.
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+<section id="troubleshooting">
+
+<h2>Common Computer Problems</h2>
+
+<details>
+<summary>Computer not starting</summary>
+<p>
+Check the power connection and
+monitor connection. If the computer
+still does not start, arrange a diagnosis.
+</p>
+</details>
+
+<details>
+<summary>Windows running slowly</summary>
+<p>
+Check available storage, startup
+applications and Windows updates.
+</p>
+</details>
+
+<details>
+<summary>Printer not printing</summary>
+<p>
+Check printer power, connection,
+paper status and the print queue.
+</p>
+</details>
+
+<details>
+<summary>Wi-Fi not working</summary>
+<p>
+Check Wi-Fi settings, router status
+and the network connection.
+</p>
+</details>
+
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Our Computer Service</h2>
+
+<p>
+Name: Sunil Kumar M N
+</p>
+
+<p>
+Phone: 9594522370, 9076410442
+</p>
+
+<p>
+Email: skmn67@gmail.com, skmn67@zohomail.in
+</p>
+
+<p>
+Location: Poyil House, Pulliode, Kadirur, Thalassery-670 642
+</p>
+
+<a class="button"
+href="mailto:skmn67@gmail.com">
+Send Email
+</a>
+
+</section>
+
+<footer>
+
+<p>
+&copy; <span id="year"></span>
+Delta PC Care & Computer Solutions.
+All Rights Reserved.
+</p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
